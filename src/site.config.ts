@@ -75,7 +75,7 @@ export const site = {
     realName: 'WJGET',
   },
 
-  credit: { name: 'Kanvo Studio', url: 'https://topelus.github.io/kanvo-studio/' },
+  credit: { name: 'Kanvo Studio', url: 'https://kanvostudio.github.io/kanvo-studio/' },
   /** WhatsApp de Kanvo Studio (bandeau du concept). */
   kanvoWhatsapp: '2290157398522',
 } as const;
